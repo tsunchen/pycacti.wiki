@@ -1,6 +1,8 @@
 Welcome to the pycacti wiki!
 
-
+2017-07-21:Auto Cacti Report 
+实验目的：
+引入多线程的cacti报告采集生成，目的提高和充分利用CPU的性能！
 
 
 2017-07-20:
