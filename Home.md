@@ -1,6 +1,22 @@
 Welcome to the pycacti wiki!
 
-2017-07-
+
+
+
+2017-07-20:
+Auto Cacti Report 
+1. 自动化输出cacti报告的图表，获取cacti数据生成图表manji.png；
+    设计目的省略步骤如下：
+    A. url输入，
+    B. 用户登录界面， 
+    C. search项目输入，
+    D. 截取时间段和日期的刷新，
+2. 本次升级的目标是自动发送邮件的考虑
+    定时发送邮件；
+设计流程如下：
+1. python pycacti-manjisweet.py
+2. mutt -s "manjisweet attachment-png" chen.chaoqun@21viacloud.com < test.txt -a /backups/localroot/pub/easybridge-BA/manjisweet/1500336000.0.png
+如果发现no command , 补充安装：(yum install mutt)
 
 
 2017-07-16
