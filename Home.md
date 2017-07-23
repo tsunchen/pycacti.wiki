@@ -1,5 +1,8 @@
 Welcome to the pycacti wiki!
 
+2017-07-23:
+1. 增加实时def模块，附件显示预期的实时图表，为跟进做好准备[code: 2017-07-23]
+
 2017-07-21:Auto Cacti Report 
 实验目的：
 引入多线程的cacti报告采集生成，目的提高和充分利用CPU的性能！
